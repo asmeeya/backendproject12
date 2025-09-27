@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Spaghetti Carbonara - Foodilicious</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #fff8f0;
+      color: #333;
+      margin: 0;
+      padding: 2rem;
+      max-width: 800px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    h1 {
+      color: #ff5722;
+    }
+    .gallery {
+      display: flex;
+      gap: 1rem;
+      overflow-x: auto;
+      padding: 1rem 0;
+    }
+    .gallery img {
+      width: 250px;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 3px 8px rgba(255, 87, 34, 0.3);
+      flex-shrink: 0;
+    }
+    a.back-link {
+      display: inline-block;
+      margin-top: 2rem;
+      color: #ff5722;
+      text-decoration: none;
+      font-weight: 700;
+    }
+    a.back-link:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <h1>Spaghetti Carbonara</h1>
+  <p>Creamy sauce with pancetta, eggs, and parmesan cheese.</p>
+
+  <div class="gallery">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKcYWASqir6jANOc9lOOhC7bZTCud-DBSIUA&s" alt="Spaghetti Carbonara 1" />
+    <img src="https://foodhub.scene7.com/is/image/woolworthsltdprod/spinach-carbonara-with-bacon:Square-1300x1300" alt="Spaghetti Carbonara 2" />
+    <img src="https://media.istockphoto.com/id/1142391463/photo/pasta-carbonara.jpg?s=612x612&w=0&k=20&c=7gO9mReNFzY10qsmu_X4_LZ45-UcVPtzpHF-DOFp6Cc=" alt="Spaghetti Carbonara 3" />
+  </div>
+
+ <button class="back-link" onclick="asmi()">&larr; Back to Menu</a></button>
+  <script>
+    function asmi(){
+      window.location.href="/home";
+    }
+  </script>
+</body>
+</html>

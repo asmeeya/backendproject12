@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cheeseburger - Foodilicious</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #fff8f0;
+      color: #333;
+      margin: 0;
+      padding: 2rem;
+      max-width: 800px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    h1 {
+      color: #ff5722;
+    }
+    .gallery {
+      display: flex;
+      gap: 1rem;
+      overflow-x: auto;
+      padding: 1rem 0;
+    }
+    .gallery img {
+      width: 250px;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 3px 8px rgba(255, 87, 34, 0.3);
+      flex-shrink: 0;
+    }
+    a.back-link {
+      display: inline-block;
+      margin-top: 2rem;
+      color: #ff5722;
+      text-decoration: none;
+      font-weight: 700;
+    }
+    a.back-link:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <h1>Cheeseburger</h1>
+  <p>Juicy grilled beef patty with cheddar cheese and fresh veggies.</p>
+
+  <div class="gallery">
+    <img src="https://sargento.com/assets/Uploads/Recipe/Image/burger_0__FocusFillWyIwLjAwIiwiMC4wMCIsODAwLDQ3OF0_CompressedW10.jpg" alt="Cheeseburger 1" />
+    <img src="https://media.istockphoto.com/id/617364554/photo/hamburger-with-fries.jpg?s=612x612&w=0&k=20&c=t8fMIRewNFRU7YSMNWIx2axoyZNjsh0cxHM4vYMALf8=" alt="Cheeseburger 2" />
+    <img src="https://images.unsplash.com/photo-1572802419224-296b0aeee0d9?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Y2hlZXNlYnVyZ2VyfGVufDB8fDB8fHww" alt="Cheeseburger 3" />
+  </div>
+<button class="back-link" onclick="asmi()">&larr; Back to Menu</a></button>
+  <script>
+    function asmi(){
+      window.location.href="/home";
+    }
+  </script>
+</html>

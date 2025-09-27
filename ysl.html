@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YSL – Aesthetic Luxury</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@700&family=Inter:wght@400;500&display=swap');
+
+    :root {
+      --cream: #f4f0ec;
+      --black: #1b1b1b;
+      --gold: #c9ac8c;
+      --gray: #555;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--cream);
+      color: var(--black);
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: var(--cream);
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      border-bottom: 1px solid #ddd;
+    }
+
+    header h1 {
+      font-family: 'Libre Baskerville', serif;
+      font-size: 2rem;
+      color: var(--black);
+      letter-spacing: 2px;
+    }
+
+    nav a {
+      margin-left: 30px;
+      text-decoration: none;
+      color: var(--black);
+      font-weight: 500;
+      font-size: 1rem;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: var(--gold);
+    }
+
+    .hero {
+      height: 80vh;
+      background: url('https://images.unsplash.com/photo-1520975922168-742daeb38f43?auto=format&fit=crop&w=1950&q=80') center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      text-align: center;
+      color: white;
+    }
+
+    .hero h2 {
+      font-family: 'Libre Baskerville', serif;
+      font-size: 3rem;
+      background: rgba(0, 0, 0, 0.6);
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    .section {
+      max-width: 1100px;
+      margin: 60px auto;
+      padding: 0 20px;
+    }
+
+    .section-title {
+      font-family: 'Libre Baskerville', serif;
+      font-size: 2.4rem;
+      margin-bottom: 20px;
+      text-align: center;
+      color: var(--black);
+    }
+
+    .section-description {
+      text-align: center;
+      color: var(--gray);
+      margin-bottom: 40px;
+      font-size: 1.1rem;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .product-card {
+      background-color: white;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+      transition: transform 0.3s ease;
+    }
+
+    .product-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .product-image {
+      width: 100%;
+      height: 360px;
+      object-fit: cover;
+    }
+
+    .product-info {
+      padding: 20px;
+      text-align: center;
+    }
+
+    .product-info h3 {
+      font-family: 'Libre Baskerville', serif;
+      font-size: 1.4rem;
+      color: var(--black);
+    }
+
+    .product-info p {
+      color: var(--gray);
+      font-size: 0.95rem;
+      margin: 10px 0;
+    }
+
+    .product-info span {
+      font-weight: bold;
+      color: var(--gold);
+      font-size: 1.1rem;
+    }
+
+    footer {
+      background-color: var(--cream);
+      text-align: center;
+      padding: 30px 20px;
+      color: var(--gray);
+      font-size: 0.9rem;
+      border-top: 1px solid #ddd;
+    }
+
+    /* Responsive Nav */
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      nav {
+        margin-top: 10px;
+      }
+
+      nav a {
+        margin-left: 0;
+        margin-right: 15px;
+      }
+
+      .hero h2 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>YSL</h1>
+    <nav>
+      <a href="#collections">Collections</a>
+      <a href="#products">Products</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h2>Redefining Elegance in Every Thread</h2>
+  </section>
+
+  <!-- COLLECTIONS -->
+  <section id="collections" class="section">
+    <h2 class="section-title">Featured Collections</h2>
+    <p class="section-description">Discover our latest seasonal line blending heritage with contemporary design. Each piece is crafted with precision and purpose.</p>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="products" class="section">
+    <h2 class="section-title">Shop The Look</h2>
+    <div class="products">
+      <div class="product-card">
+        <img class="product-image" src="https://images.unsplash.com/photo-1592878815211-8ccf5757fbdb?auto=format&fit=crop&w=400&q=80" alt="YSL Dress" />
+        <div class="product-info">
+          <h3>Silk Draped Gown</h3>
+          <p>Timeless elegance in soft flowing fabric.</p>
+          <span>$4,500</span>
+        </div>
+      </div>
+      <div class="product-card">
+        <img class="product-image" src="https://images.unsplash.com/photo-1622224470549-661b711d3a13?auto=format&fit=crop&w=400&q=80" alt="YSL Bag" />
+        <div class="product-info">
+          <h3>Le 5 à 7 Shoulder Bag</h3>
+          <p>Minimalist silhouette, maximum impact.</p>
+          <span>$2,300</span>
+        </div>
+      </div>
+      <div class="product-card">
+        <img class="product-image" src="https://images.unsplash.com/photo-1520975684821-2662deddb623?auto=format&fit=crop&w=400&q=80" alt="YSL Suit" />
+        <div class="product-info">
+          <h3>Classic Tuxedo Jacket</h3>
+          <p>The iconic YSL Le Smoking suit reinvented.</p>
+          <span>$3,800</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <h2 class="section-title">About YSL</h2>
+    <p class="section-description">Founded in 1961, Yves Saint Laurent transformed fashion by bringing high couture into ready-to-wear. Today, the house continues its legacy of bold elegance and rebellious style under a modern vision.</p>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <h2 class="section-title">Contact Us</h2>
+    <p class="section-description">
+      Email: <a href="mailto:contact@ysl.com" style="color:var(--gold); text-decoration:none;">contact@ysl.com</a><br>
+      Phone: +33 1 23 45 67 89<br>
+      Visit us in Paris, Milan, or New York.
+    </p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    &copy; 2025 Yves Saint Laurent. Crafted with elegance.
+  </footer>
+
+</body>
+</html>
+
+
+

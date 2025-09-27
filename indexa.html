@@ -1,0 +1,297 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Foodilicious - Food Delivery</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #fff8f0;
+      color: #333;
+      margin: 0;
+    }
+    header {
+      background-color: #ff5722;
+      color: white;
+      padding: 1rem 2rem;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    header h1 {
+      margin: 0;
+    }
+    nav {
+      margin-top: 0.5rem;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 1rem;
+      font-weight: 600;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #ffe0b2;
+    }
+    main {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+    h2 {
+      border-bottom: 3px solid #ff5722;
+      padding-bottom: 0.5rem;
+      margin-bottom: 1rem;
+    }
+    .menu-items {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      justify-content: center;
+    }
+    .menu-card {
+      background: white;
+      box-shadow: 0 3px 8px rgba(255, 87, 34, 0.2);
+      border-radius: 10px;
+      overflow: hidden;
+      max-width: 260px;
+      flex: 1 1 260px;
+      text-align: center;
+      padding-bottom: 1rem;
+      transition: transform 0.3s;
+    }
+    .menu-card:hover {
+      transform: scale(1.05);
+    }
+    .menu-card img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      border-bottom: 3px solid #ff5722;
+    }
+    .menu-card h3 {
+      margin: 0.75rem 0 0.5rem 0;
+    }
+    .menu-card p {
+      font-size: 0.9rem;
+      color: #555;
+      padding: 0 0.8rem;
+    }
+    .price {
+      font-weight: 700;
+      color: #ff5722;
+      font-size: 1.1rem;
+      margin-top: 0.5rem;
+      display: block;
+    }
+    a.view-more-btn {
+      display: inline-block;
+      background-color: #ff5722;
+      border: none;
+      color: white;
+      font-weight: 700;
+      padding: 0.5rem 1rem;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 1rem;
+      margin-top: 0.7rem;
+      text-decoration: none;
+      transition: background-color 0.3s;
+    }
+    a.view-more-btn:hover {
+      background-color: #e64a19;
+    }
+    form {
+      background: white;
+      padding: 1.5rem;
+      border-radius: 10px;
+      box-shadow: 0 3px 8px rgba(255, 87, 34, 0.2);
+      max-width: 500px;
+      margin: 0 auto;
+    }
+    label {
+      font-weight: 600;
+    }
+    input[type="text"],
+    input[type="number"],
+    select,
+    textarea {
+      width: 100%;
+      padding: 0.5rem;
+      margin-top: 0.3rem;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 1rem;
+      box-sizing: border-box;
+    }
+    button {
+      background-color: #ff5722;
+      border: none;
+      color: white;
+      font-weight: 700;
+      padding: 0.7rem 1.5rem;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 1.1rem;
+      margin-top: 1rem;
+      transition: background-color 0.3s;
+    }
+    button:hover {
+      background-color: #e64a19;
+    }
+    .order-message {
+      color: green;
+      margin-top: 1rem;
+      text-align: center;
+    }
+    #contact {
+      text-align: center;
+      margin-top: 3rem;
+    }
+    footer {
+      text-align: center;
+      background-color: #ff5722;
+      color: white;
+      padding: 1.5rem 0;
+      margin-top: 4rem;
+    }
+    /* Responsive */
+    @media (max-width: 600px) {
+      .menu-items {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Foodilicious</h1>
+    <nav>
+      <a href="#menu">Menu</a>
+      <a href="#order">Order</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <section id="menu">
+      <h2>Search Your Meal For Today</h2>
+      <div class="menu-items">
+        <div class="menu-card">
+          <img src="https://cookingitalians.com/wp-content/uploads/2024/11/Margherita-Pizza.jpg" alt="Margherita Pizza" />
+          <h3>Margherita Pizza</h3>
+          <p>Classic delight with 100% real mozzarella cheese.</p>
+          <span class="price">$8.99</span>
+          <button onclick="chicken()" class="view-more-btn">View More</button>
+        </div>
+        <div class="menu-card">
+          <img src="https://sargento.com/assets/Uploads/Recipe/Image/burger_0__FocusFillWyIwLjAwIiwiMC4wMCIsODAwLDQ3OF0_CompressedW10.jpg" alt="Cheeseburger" />
+          <h3>Cheeseburger</h3>
+          <p>Juicy grilled beef patty with cheddar cheese and fresh veggies.</p>
+          <span class="price">$6.49</span>
+         <button onclick="cheese()" class="view-more-btn">View More</button>
+        </div>
+        <div class="menu-card">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKcYWASqir6jANOc9lOOhC7bZTCud-DBSIUA&s" alt="Spaghetti Carbonara" />
+          <h3>Spaghetti Carbonara</h3>
+          <p>Creamy sauce with pancetta, eggs, and parmesan cheese.</p>
+          <span class="price">$9.99</span>
+          <button onclick="nodle()" class="view-more-btn">View More</button>
+        </div>
+        <div class="menu-card">
+          <img src="https://embed.widencdn.net/img/beef/g4wywa1li0/exact/Saucy%20Beef%20Wraps%20-%2004.tif?keep=c&u=7fueml" alt="Chicken Wrap" />
+          <h3>Chicken Wrap</h3>
+          <p>Seasoned chicken, and then layer it on a tortilla with crisp lettuce, fresh vegetables.</p>
+          <span class="price">$10</span>
+          <button onclick="chicken()" class="view-more-btn">View More</button>
+        </div>
+        <div class="menu-card">
+          <img src="https://madhurasrecipe.com/wp-content/uploads/2022/12/Chicken-Biryani-Featured.jpg" alt="Afgani Biryani" />
+          <h3>Afgani Biryani</h3>
+          <p>A celebratory meal made using meat, rice, yogurt, onion, and spices.</p>
+          <span class="price">$10.99</span>
+          <a href="afgani-biryani.html" class="view-more-btn">View More</a>
+        </div>
+        <div class="menu-card">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgqFKTXuGxHPJ2HbGMXiHkwUR3h7SRhDo83w&s" alt="Delicious Dumplings" />
+          <h3>Delicious Dumplings</h3>
+          <p>Delicate, bite-sized treats of different fillings wrapped in a thin layer of dough.</p>
+          <span class="price">$8.59</span>
+          <a href="delicious-dumplings.html" class="view-more-btn">View More</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="order">
+      <h2>Check in to Your Order</h2>
+      <form id="order-form" onsubmit="return submitOrder(event)">
+        <label for="name">Name:</label><br />
+        <input type="text" id="name" name="name" required /><br /><br />
+        <label for="address">Delivery Address:</label><br />
+        <textarea id="address" name="address" rows="3" required></textarea><br /><br />
+        <label for="food">Select Food:</label><br />
+        <select id="food" name="food" required>
+          <option value="">--Choose an item--</option>
+          <option value="Margherita Pizza">$8.99 - Margherita Pizza</option>
+          <option value="Cheeseburger">$6.49 - Cheeseburger</option>
+          <option value="Spaghetti Carbonara">$9.99 - Spaghetti Carbonara</option>
+          <option value="Chicken Wrap">$10 - Chicken Wrap</option>
+          <option value="Afgani Biryani">$10.99 - Afgani Biryani</option>
+          <option value="Delicious Dumplings">$8.59 - Delicious Dumplings</option>
+        </select><br /><br />
+        <label for="quantity">Quantity:</label><br />
+        <input type="number" id="quantity" name="quantity" min="1" max="10" value="1" required /><br /><br />
+        <button type="submit">Order Now</button>
+      </form>
+      <p id="order-message" class="order-message"></p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <p>Email: support@Foodilicious.com</p>
+      <p>Phone: +1 234 567 8900</p>
+      <p>Address: 123 Food St, Flavor Town</p>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2025 Foodilicious Food Delivery. All rights reserved.
+  </footer>
+
+  <script>
+    function submitOrder(event) {
+      event.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const address = document.getElementById('address').value.trim();
+      const food = document.getElementById('food').value;
+      const quantity = parseInt(document.getElementById('quantity').value);
+
+      if (name && address && food && quantity > 0) {
+        document.getElementById('order-message').textContent = `Thank you, ${name}! Your order for ${quantity} x ${food} has been received and will be delivered to: ${address}`;
+        event.target.reset();
+      } else {
+        alert('Please fill out all fields correctly.');
+        document.getElementById('order-message').textContent = '';
+      }
+      return false;
+    }
+
+
+
+    function chicken(){
+        window.location.href="/chicken";
+    }
+    function cheese(){
+        window.location.href="/cheese";
+    }
+
+    function nodle(){
+        window.location.href="/nodle";
+    }
+  </script>
+</body>
+</html>

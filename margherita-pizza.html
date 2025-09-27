@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Margherita Pizza - Foodilicious</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #fff8f0;
+      color: #333;
+      margin: 0;
+      padding: 2rem;
+      max-width: 800px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    h1 {
+      color: #ff5722;
+    }
+    .gallery {
+      display: flex;
+      gap: 1rem;
+      overflow-x: auto;
+      padding: 1rem 0;
+    }
+    .gallery img {
+      width: 250px;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 3px 8px rgba(255, 87, 34, 0.3);
+      flex-shrink: 0;
+    }
+    a.back-link {
+      display: inline-block;
+      margin-top: 2rem;
+      color: #ff5722;
+      text-decoration: none;
+      font-weight: 700;
+    }
+    a.back-link:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <h1>Margherita Pizza</h1>
+  <p>Classic delight with 100% real mozzarella cheese.</p>
+
+  <div class="gallery">
+    <img src="https://cookingitalians.com/wp-content/uploads/2024/11/Margherita-Pizza.jpg" alt="Margherita Pizza 1" />
+    <img src="https://t3.ftcdn.net/jpg/04/44/86/70/360_F_444867086_79U7yvSiS6LaEWo8nN0ZYX8CJ7NhvhJh.jpg" 2alt="Margherita Pizza 2" />
+    <img src="https://media.istockphoto.com/id/1393150881/photo/italian-pizza-margherita-with-cheese-and-tomato-sauce-on-the-board-on-grey-table-macro-close.jpg?s=612x612&w=0&k=20&c=kL0Vhg2XKBjEl__iG8sFv31WTiahdpLc3rTDtNZuD2g=" alt="Margherita Pizza 3" />
+  </div>
+
+  <button class="back-link" onclick="asmi()">&larr; Back to Menu</a></button>
+  <script>
+    function asmi(){
+      window.location.href="/home";
+    }
+  </script>
+</body>
+</html>
